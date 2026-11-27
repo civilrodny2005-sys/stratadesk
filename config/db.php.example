@@ -1,0 +1,9 @@
+<?php
+// config/db.php.example
+$host    = 'localhost';
+$db      = 'stratadesk_db';
+$user    = 'YOUR_DB_USER';
+$pass    = 'YOUR_DB_PASSWORD';
+$charset = 'utf8mb4';
+
+// PDO setup...
