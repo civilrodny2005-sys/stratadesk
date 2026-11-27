@@ -1,0 +1,5 @@
+# Fichye sekirite ak konfigirasyon lokal
+config/db.php
+.env
+.DS_Store
+Thumbs.db

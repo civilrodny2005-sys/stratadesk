@@ -1,0 +1,270 @@
+/* css/style.css */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, Helvetica, sans-serif;
+    background-color: #1e293b;
+    color: #1f2937;
+    line-height: 1.5;
+    min-height: 100vh;
+}
+
+/* Fon bèl imaj pou paj koneksyon ak enskripsyon */
+body.auth-page {
+    background: url('bg.webp') no-repeat center center fixed;
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 24px;
+    position: relative;
+}
+
+/* Ti kouch nwa lejè pou tèks la toujou lizib sou foto a */
+body.auth-page::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    background: rgba(15, 23, 42, 0.28);
+    z-index: 0;
+}
+
+/* Bwat vè flou (glassmorphism) */
+.glass-card {
+    position: relative;
+    z-index: 1;
+    width: 100%;
+    max-width: 420px;
+    padding: 32px 28px;
+    border-radius: 20px;
+    background: rgba(255, 255, 255, 0.22);
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+    border: 1px solid rgba(255, 255, 255, 0.38);
+    box-shadow: 0 16px 40px rgba(0, 0, 0, 0.35);
+    color: #ffffff;
+}
+
+.glass-card h1 {
+    text-align: center;
+    font-size: 1.65rem;
+    font-weight: 600;
+    margin-bottom: 22px;
+    color: #ffffff;
+    text-shadow: 0 1px 6px rgba(0, 0, 0, 0.35);
+}
+
+.glass-card form div {
+    margin-bottom: 14px;
+}
+
+.glass-card label {
+    display: block;
+    font-size: 0.88rem;
+    font-weight: 500;
+    margin-bottom: 5px;
+    color: #f8fafc;
+}
+
+.glass-card input[type="text"],
+.glass-card input[type="email"],
+.glass-card input[type="password"] {
+    width: 100%;
+    padding: 11px 14px;
+    border-radius: 12px;
+    border: 1px solid rgba(255, 255, 255, 0.35);
+    background: rgba(255, 255, 255, 0.22);
+    color: #ffffff;
+    font-size: 0.95rem;
+    outline: none;
+    transition: background 0.2s ease, border-color 0.2s ease;
+}
+
+.glass-card input::placeholder {
+    color: rgba(255, 255, 255, 0.72);
+}
+
+.glass-card input:focus {
+    background: rgba(255, 255, 255, 0.32);
+    border-color: rgba(255, 255, 255, 0.8);
+}
+
+/* Bouton klè ki kanpe byen tankou nan egzanp lan */
+.glass-card button[type="submit"] {
+    width: 100%;
+    margin-top: 6px;
+    padding: 11px 16px;
+    border-radius: 999px;
+    border: none;
+    background-color: #f8fafc;
+    color: #1e293b;
+    font-size: 0.95rem;
+    font-weight: 600;
+    cursor: pointer;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.2);
+    transition: transform 0.15s ease, background-color 0.2s ease;
+}
+
+.glass-card button[type="submit"]:hover {
+    background-color: #ffffff;
+    transform: translateY(-1px);
+}
+
+.glass-footer {
+    margin-top: 18px;
+    text-align: center;
+    font-size: 0.9rem;
+    color: rgba(255, 255, 255, 0.92);
+}
+
+.glass-footer a {
+    color: #ffffff;
+    font-weight: 600;
+    text-decoration: underline;
+}
+
+/* Mesaj alèt sou bwat vè a */
+.glass-card .alert-error {
+    background-color: rgba(185, 28, 28, 0.78);
+    color: #ffffff;
+    border: 1px solid rgba(254, 202, 202, 0.5);
+    padding: 10px 12px;
+    border-radius: 10px;
+    margin-bottom: 14px;
+    font-size: 0.88rem;
+}
+
+.glass-card .alert-success {
+    background-color: rgba(21, 128, 61, 0.78);
+    color: #ffffff;
+    border: 1px solid rgba(187, 247, 208, 0.5);
+    padding: 10px 12px;
+    border-radius: 10px;
+    margin-bottom: 14px;
+    font-size: 0.88rem;
+}
+
+/* --- Stil pou tablodbò & paj entèn yo --- */
+.container {
+    max-width: 960px;
+    margin: 24px auto;
+    background: #ffffff;
+    padding: 24px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+}
+
+header {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    padding-bottom: 16px;
+    margin-bottom: 20px;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+h1 {
+    font-size: 1.5rem;
+    color: #111827;
+}
+
+h2 {
+    font-size: 1.15rem;
+    margin: 20px 0 12px;
+    color: #111827;
+}
+
+a {
+    color: #2563eb;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+.container form div {
+    margin-bottom: 12px;
+}
+
+.container label {
+    display: inline-block;
+    font-weight: bold;
+    margin-bottom: 4px;
+    font-size: 0.92rem;
+}
+
+.container input[type="text"],
+.container input[type="email"],
+.container input[type="password"],
+.container select,
+.container textarea {
+    width: 100%;
+    max-width: 480px;
+    padding: 8px 10px;
+    border: 1px solid #cbd5e1;
+    border-radius: 5px;
+    font-size: 0.95rem;
+    font-family: inherit;
+}
+
+.container button {
+    background-color: #2563eb;
+    color: #ffffff;
+    border: none;
+    padding: 8px 14px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 0.9rem;
+}
+
+.container button:hover {
+    background-color: #1d4ed8;
+}
+
+.alert-error {
+    background-color: #fef2f2;
+    color: #b91c1c;
+    border: 1px solid #fecaca;
+    padding: 10px 12px;
+    border-radius: 5px;
+    margin-bottom: 14px;
+}
+
+.alert-success {
+    background-color: #f0fdf4;
+    color: #15803d;
+    border: 1px solid #bbf7d0;
+    padding: 10px 12px;
+    border-radius: 5px;
+    margin-bottom: 14px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+
+th, td {
+    padding: 10px 12px;
+    border: 1px solid #e5e7eb;
+    text-align: left;
+    vertical-align: top;
+}
+
+th {
+    background-color: #f8fafc;
+    font-weight: bold;
+}
+
+.actions form {
+    display: inline;
+    margin-left: 6px;
+}
